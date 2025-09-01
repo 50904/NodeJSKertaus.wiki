@@ -36,3 +36,41 @@ Edellä kuvatun koodin jälkeen kirjoitetaan palvelimen varsinainen ohjelmakoodi
 app.listen(PORT)
 console.log('Started server on port', PORT)
 ```
+
+URL-reititys
+Seuraavassa esimerkissä on reitit koti- ja about-sivulle:
+
+```handlebars
+// MÄÄRITELLÄÄN URL-REITIT
+// -----------------------
+
+// Kotisivu, so. URL pelkästään palvelimen osoite
+app.get('/',(req, res) => {
+
+    // Tämä on leikisti dynaamista dataa, joka on tullut tietokannasta
+    let today = 'keskiviikko';
+    let food = 'nakit ja muusi';
+
+    // Mudostetaan JSON-objekti, joka voidaan lähettää sivulle korvaamaan {{}}-muuttujat
+
+    let dataToSend = {
+    'dayName': today,
+    'menu': food
+    };
+
+    // Renderöidään kotisivu lähettämällä sinne data
+    res.render('index', dataToSend);
+});
+
+// URL-reitti About-sivulle
+app.get('/about',(req, res) => {
+    // Simuloidaan dynaamista dataa
+    let aboutData = {
+        'team': 'TiVi20oa'
+    };
+    res.render('about', aboutData);
+
+});
+
+```
+
