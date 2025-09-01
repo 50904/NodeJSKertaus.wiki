@@ -7,6 +7,7 @@ Kun repositorio on kloonattu paikalliselle koneelle, luodaan package.json-tiedos
 `npm install express-handlebars`
 
 ```handlebars
+
 {
   "name": "node-express-perusharjoitus",
   "version": "1.0.0",
