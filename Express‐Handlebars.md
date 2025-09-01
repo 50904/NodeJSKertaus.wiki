@@ -29,3 +29,5 @@ app.set('views', './views');
 app.engine('handlebars', engine());
 app.set('view engine','handlebars');
 ```
+
+Edellä kuvatun koodin jälkeen kirjoitetaan palvelimen varsinainen ohjelmakoodi, jonka ytimen muodostaa URL-reititys. Viimeisenä riveinä app.js-tiedostossa on palvelimen käynnistys ja mahdolliset lokitulostukset.
