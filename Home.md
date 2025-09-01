@@ -2,9 +2,9 @@ Asennetaan node.js-ympäristö, jollei sitä ole koneessa ennestään. Lataus ta
 
 Kun repositorio on kloonattu paikalliselle koneelle, luodaan package.json-tiedosto, joka sisältää sovelluksen perustiedot ja listaa asennetut kirjastot. Luonti tapahtuu komennolla npm init Esimerkkisovellus tallennetaan nimellä app.js ja sitä varten asennetaan express- ja express-handlebars-kirjastot:
 
-npm install express
+`npm install express`
 
-npm install express-handlebars
+`npm install express-handlebars`
 
 ```handlebars
 {
