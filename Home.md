@@ -35,3 +35,5 @@ npm install express-handlebars
   }
 }
 ```
+
+Jotta palvelinta ei tarvitse jatkuvasti käynnistää koodimuutosten jälkeen voi asentaa nodemon-sovelluksen komennolla npm install nodemon. Tarvittaessa komennon perään voi lisätä argumentin -g jolloin laajennus on käytettävissä kaikissa Node-projekteissa.
